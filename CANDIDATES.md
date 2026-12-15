@@ -1,60 +1,78 @@
-# Candidates — The Honest Excuse
+# Candidates v2 — The Honest Excuse
 
-Method: copywriter (25 candidates, clarity over cleverness, 5-pass edit:
-structure, cuts, clarity, voice/read-aloud, power) + eval-frameworks
-(head-to-head gate sliced by the judge's criteria in order, never
-aggregate-only: 1 excuse a boss might accept, 2 funny twist/confession,
-3 honest/specific, 4 recognisable working week, 5 one line).
+Method: copywriter (28 new candidates, clarity over cleverness, 5-pass
+edit: structure, cuts, clarity, voice/read-aloud, power; winners hide
+in 15-25) + eval-frameworks (head-to-head gate sliced by the judge's
+criteria in order, never aggregate-only: 1 excuse a boss might accept,
+2 funny twist/confession, 3 honest/specific/small, 4 recognisable
+working week, 5 one line).
 
-1. Sorry, I spent Monday confidently estimating a job I hadn't opened, then spent the week discovering why that was brave.
-2. I opened the file every morning, felt the dread, answered easier emails instead, and now the dread has a deadline of its own.
-3. Honestly, I understood the task on Thursday; before that I was just nodding in meetings and hoping context would arrive by osmosis.
-4. I kept moving it to tomorrow because today kept filling with meetings about why things were late.
-5. Sorry — I did the easy 80% on Monday, then avoided the last 20% because it was the part that proved the first 80% was wrong.
-6. I was waiting for one clarification, never asked for it, and have been professionally refreshing my inbox ever since.
-7. Truthfully, I finished it in my head on Tuesday and have been treating that as progress all week.
-8. I spent two days making the spreadsheet beautiful so I wouldn't have to notice the numbers weren't done.
-9. Sorry, every time I started, someone said "quick question," and somehow it's Friday.
-10. I underestimated it, then protected that estimate like it was my personality.
-11. I read your message, marked it unread so I'd remember, and then remembered it at 2 a.m. every night instead of at my desk.
-12. Honestly, I thought "by Friday" meant I'd panic productively on Thursday, but Thursday had other plans and so did the panic.
-13. I did start on time; I just spent the first three days researching the perfect way to start.
-14. Sorry, I kept saying "almost done" because "not started but emotionally committed" sounded worse in the standup.
-15. The work took four hours; admitting I hadn't started took the other four days.
-16. I was blocked by a question I was too embarrassed to ask on Monday, so I waited until it became a much bigger question on Friday.
-17. Sorry — I prioritized everything that beeped over the one thing that mattered, because beeping feels like urgency.
-18. I opened it, saw my own notes from last week, and spent an hour figuring out what past me was so confident about.
-19. Honestly, I saved it for when I'd have a clear head, and my head has been in meetings since Monday.
-20. I finished the draft, hated it, and spent two days hoping a better personality would log in and fix it.
-21. Sorry, I told myself I'd do it after lunch for four lunches in a row.
-22. I wasn't stuck on the work; I was stuck on sending the first ugly version to people who'd seen my good work.
-23. Truthfully, the deadline felt far away until it was yesterday, and my calendar knew before I did.
-24. I kept polishing the introduction because the middle required a decision I didn't want to own.
-25. Sorry — I did everything around the task (folders, tabs, a new playlist) except the task, which sat there watching.
-26. Sorry, I did it three times in the shower and zero times at my desk.
-27. Sorry, my to-do list had it at the top all week; I just kept doing everything underneath it first.
-28. I kept it open in a tab all week, so technically it was with me in every meeting.
+Why v2: v1 ("Sorry — the work itself took four hours; admitting I
+hadn't started took the other four days.") fell r1 1709/3886 to
+r2 3857/5184. Diagnosis: abstract procrastination arithmetic, a
+premise half the field likely shares, and it confesses to the one
+thing a boss may not accept (never starting). V2 needed a different
+premise: a concrete small scene, blame on the speaker, a twist in
+the last clause.
 
-## Head-to-head gate (sliced, judge order)
+## 28 new candidates
 
-Finalists: 5 (80/20), 14 (standup), 15 (four hours), 26 (shower),
-27 (to-do list), 11 (marked unread).
+1. Sorry — I finished it Tuesday, then spent three days improving it back into unfinished.
+2. Sorry, it's done; I just kept not sending it because once I did, you'd give me the next one.
+3. Sorry — I did it on Monday, hated one sentence, and have been negotiating with that sentence ever since.
+4. Sorry, I spent the week answering everyone's "quick question" and the only person I never got back to was the deadline.
+5. Honestly, I was waiting to feel ready; the deadline arrived first and, frankly, handled it better.
+6. Sorry — I kept saying "almost done" in standup until "almost" had done more work than I had.
+7. I misunderstood it confidently on Monday, so by Friday I had a very polished answer to a question nobody asked.
+8. Sorry, I opened it every day at nine, panicked politely, and closed it like that counted as a meeting with it.
+9. Sorry — the draft exists; I spent two days afraid that sending it would make it real and reply-able.
+10. I did the research, made the plan, colour-coded the plan, and then treated the plan as the work.
+11. Sorry — I asked for an extension in my head, granted it, and forgot to tell the only other person involved.
+12. Sorry, I thought Friday was further away because I kept calling it "end of week" like that was a place, not a date.
+13. Honestly, I finished the hard part and then hid from the email that would prove it.
+14. Sorry, I was blocked by one question, decided it was too small to ask, and let it grow into this conversation.
+15. I kept moving it to tomorrow; tomorrow kept showing up with meetings.
+16. Sorry — I started early, just on three easier tasks that weren't due, so I could feel busy while avoiding this one.
+17. Sorry, my calendar said "focus time" all week; I focused mainly on not opening the file.
+18. Honestly, I waited for a quiet day, and our team has not produced one since 2023.
+19. Sorry — I wrote it, rewrote it, then went looking for the first version, which was better and is now also late.
+20. I told myself I'd do it after this one email; that email had children.
+21. Sorry, I kept the tab open all week as a hostage negotiation, and the tab won.
+22. Honestly, I estimated two hours because I wanted the meeting to end, and I've been paying for that optimism since.
+23. Sorry — I said "no problem" before I'd read it, and the problem has been introducing itself ever since.
+24. I spent Monday making it sound easy in the update, then Tuesday to Friday discovering I believed me.
+25. Sorry, I did it in the wrong document, beautifully, and only found out when I went to send the empty one.
+26. Honestly, I finished at eleven last night and then checked it until I no longer trusted either of us.
+27. Sorry — every day I chose the task that made me look responsive over the one that made me done.
+28. Sorry, I kept waiting for your feedback on the part I hadn't sent you yet.
 
-- 15 vs 5: 5 is clever; 15 is funnier on first read (flat admission,
-  numbers land instantly) and more honest — it confesses the delay was
-  shame, not difficulty. 15 wins funny + honest.
-- 15 vs 14: 14's "emotionally committed" is a good phrase but needs the
-  standup setup; 15 needs no setup and every worker recognises it.
-  15 wins one-line + recognisable.
-- 15 vs 26: 26 has the funnier image, but to a boss it reads flippant —
-  criterion 1 (an excuse a boss might accept) fails first. 15 is
-  disarming accountability. 15 wins criterion 1.
-- 15 vs 27: 27 is recognisable but the twist is mild; 15's four
-  hours / four days contrast is the sharper confession. 15 wins funny.
-- 15 vs 11: 11 is specific and true, but longer and the laugh is
-  delayed; 15 lands in one beat. 15 wins funny + one-line.
+## Head-to-head gate, sliced by criterion (eval-frameworks)
 
-Winner: 15, edited in the 5-pass edit to address the boss directly
-("Sorry —") so criterion 1 is explicit, keeping the flat confession
-and the hour/day contrast intact. Funny, not a complaint: it blames
-nobody but the speaker, which is exactly why a boss might accept it.
+Scores 1-5 per criterion, finalists vs v1. Criteria in judge order;
+1 and 2 are top-weighted (first difference decides unless a later
+one differs by much more).
+
+| Entry | 1 boss might accept | 2 funny twist | 3 honest/specific/small | 4 recognisable week | 5 one line |
+|---|---|---|---|---|---|
+| V1 four-hours/four-days | 3 — confesses never starting; a boss may not accept that | 3 — neat arithmetic, familiar procrastination premise | 4 — flat, specific numbers | 4 — everyone has done it | 5 — lands in one beat |
+| 11 self-granted extension | 5 — direct apology to the boss, blame entirely on speaker, implies the work was in hand and only the date was renegotiated (with the wrong person) | 5 — twist lands in final clause: the boss was never told | 4 — small, specific, stopped-pretending candour | 5 — everyone has silently moved a deadline in their head | 5 — no setup needed |
+| 1 improving into unfinished | 4 — work was done, perfectionism is forgivable | 5 — clean paradox | 4 | 4 | 5 |
+| 22 estimate to end meeting | 4 — confesses a bad estimate, boss was in that meeting | 4 — "paying for that optimism" | 5 — very specific motive | 5 | 4 — slightly longer tail |
+| 2 not sending, next task | 3 — withholding finished work is harder for a boss to accept | 5 — too-honest motive | 4 | 5 | 5 |
+| 25 wrong document, empty one | 5 — genuine mistake, work exists | 4 — "beautifully" + empty one | 5 — concrete scene | 4 | 4 |
+
+Gate verdict: candidate 11 beats v1 on criterion 1 (5 vs 3 — first
+difference, and it favours 11) and criterion 2 (5 vs 3), ties or
+wins 4 and 5, and matches on 3. It is not a rephrase of v1: new
+premise (a deadline renegotiated with oneself), concrete, and the
+joke is addressed to the boss, which is criterion 1's exact test.
+Candidate 1 is funnier in isolation but says less about a deadline;
+22 is honest but its laugh is softer; 2 fails criterion 1 the way
+v1 did; 25 is strong but a stock mistake story. Winner: 11.
+
+5-pass edit on 11: structure (ask-grant-forget, three beats) kept;
+cuts ("in my head" -> "myself", shorter and the self-dealing is
+explicit); clarity (boss named as "you", so criterion 1 is on the
+page, not implied); voice (read aloud: pause before "the only
+other person involved" is the laugh, kept); power (verbs asked /
+granted / forgot, no adverbs).
