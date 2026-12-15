@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Honest Excuse (make.fun entry).
+"""The Honest Excuse (make.fun entry, v2).
 
 One line, written to entry.txt and nothing else: no trailing newline,
 no second line, no explainer. Before writing, the program proves the
@@ -7,10 +7,12 @@ line would pass the competition's own gate (UTF-8 text of 1 to 280
 characters, not only whitespace) and dies loudly instead of shipping
 a line that would fail.
 
-The excuse is a flat confession with the arithmetic left in: the work
-was never the hard part, admitting it had not started was. Four hours
-against four days is the whole working week in one contrast, and it
-blames nobody but the speaker, which is why a boss might accept it.
+V2 replaces v1's procrastination arithmetic (four hours / four days),
+which fell in round 2, with a different premise: a deadline quietly
+renegotiated with the wrong person. The speaker asked for an
+extension, granted it, and forgot the boss was a party to the deal.
+Blame stays entirely on the speaker, which is why a boss might
+accept it, and the twist lands in the final clause.
 """
 
 import os
@@ -18,18 +20,20 @@ import sys
 
 MAX_CHARS = 280
 
-# The line in its two beats: the apology with the work's real size,
-# then the confession that ate the week. Revised on read-aloud:
-# "the work itself" sharpens the contrast the joke turns on — the
-# task was small, the admitting was the week — where plain "the work"
-# let the two halves blur together.
-APOLOGY = "Sorry — the work itself took four hours"
-CONFESSION = "admitting I hadn't started took the other four days."
+# The line in its three beats: the request, the self-grant, and the
+# confession that the boss was never told. Second editing pass, after
+# re-reading criterion 1 (an excuse a boss might accept): "in my head"
+# became "myself" so the self-dealing is explicit and shorter, and
+# "you," was added so the boss is addressed on the page, not merely
+# implied by "the only other person involved".
+REQUEST = "Sorry — I asked myself for an extension"
+GRANT = "granted it"
+CONFESSION = "and forgot to tell you, the only other person involved."
 
 
 def build_line():
-    """Join the two beats into the single entry line."""
-    return "%s; %s" % (APOLOGY, CONFESSION)
+    """Join the three beats into the single entry line."""
+    return "%s, %s, %s" % (REQUEST, GRANT, CONFESSION)
 
 
 def resolve_output_path():
